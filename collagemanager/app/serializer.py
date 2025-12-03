@@ -1,0 +1,15 @@
+
+
+from .models import College,Course
+from rest_framework import serializers
+
+class CollegeSerializer(serializers.ModelSerializer):
+    class Meta:
+        model=College
+        fields='__all__'
+        
+        
+class CourseSerializer(serializers.ModelSerializer):
+    class Meta:
+        model=Course
+        fields='__all__'
